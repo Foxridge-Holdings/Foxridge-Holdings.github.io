@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:30:59.244Z",
+  "updatedAt": "2026-11-29T01:50:51.520Z",
   "quotes": {
     "BRK-B": {
       "c": 580.79,
@@ -347,8 +347,8 @@
       "volume": 2253822,
       "averageVolume": 5071269,
       "marketCap": 95900991488,
-      "peTTM": 21.701347,
-      "eps": 5.19,
+      "peTTM": 21.494276,
+      "eps": 5.24,
       "divYield": 0.058849912,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -369,8 +369,8 @@
       "volume": 449081,
       "averageVolume": 1700533,
       "marketCap": 16933495808,
-      "peTTM": 33.588234,
-      "eps": 4.93,
+      "peTTM": 32.725296,
+      "eps": 5.06,
       "divYield": 0.011475715,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -458,7 +458,7 @@
       "averageVolume": 105683,
       "marketCap": 3778118144,
       "peTTM": null,
-      "eps": -1.66,
+      "eps": -1.64,
       "divYield": 0,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -906,24 +906,24 @@
       "averageVolume": 1722479
     },
     "UPS": {
-      "peTTM": 21.701347,
+      "peTTM": 21.494276,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 122.41,
       "fiftyTwoWeekLow": 91.56,
       "divYield": 5.8849912,
       "beta": null,
-      "eps": 5.19,
+      "eps": 5.24,
       "volume": 2253822,
       "averageVolume": 5071269
     },
     "FTAI": {
-      "peTTM": 33.588234,
+      "peTTM": 32.725296,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 323.51,
       "fiftyTwoWeekLow": 146.48,
       "divYield": 1.1475715,
       "beta": null,
-      "eps": 4.93,
+      "eps": 5.06,
       "volume": 449081,
       "averageVolume": 1700533
     },
@@ -967,7 +967,7 @@
       "fiftyTwoWeekLow": 29.05,
       "divYield": 0,
       "beta": null,
-      "eps": -1.66,
+      "eps": -1.64,
       "volume": 30284,
       "averageVolume": 105683
     }
