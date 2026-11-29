@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:27:58.292Z",
+  "updatedAt": "2026-11-29T19:54:14.268Z",
   "quotes": {
     "BRK-B": {
       "c": 580.79,
@@ -36,13 +36,13 @@
       "exchange": "Taipei Exchange",
       "fiftyTwoWeekHigh": 288,
       "fiftyTwoWeekLow": 115,
-      "volume": 1449930,
+      "volume": 1455280,
       "averageVolume": 3001270,
       "marketCap": 9002272768,
       "peTTM": 18.145695,
       "eps": 7.55,
       "divYield": 0.017667845,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "LWLG": {
@@ -460,7 +460,7 @@
       "peTTM": null,
       "eps": -1.66,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     }
   },
@@ -759,7 +759,7 @@
       "divYield": 1.7667845000000002,
       "beta": null,
       "eps": 7.55,
-      "volume": 1449930,
+      "volume": 1455280,
       "averageVolume": 3001270
     },
     "LWLG": {
