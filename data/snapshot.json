@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:54:14.268Z",
+  "updatedAt": "2026-11-30T02:25:10.020Z",
   "quotes": {
     "BRK-B": {
       "c": 580.79,
@@ -24,25 +24,25 @@
       "extendedLabel": null
     },
     "4931.TWO": {
-      "c": 137,
-      "d": -4.5,
-      "dp": -3.1802123,
-      "o": 142,
-      "h": 144,
-      "l": 136.5,
-      "pc": 141.5,
+      "c": 145.5,
+      "d": 8.5,
+      "dp": 6.227106,
+      "o": 143.5,
+      "h": 146.5,
+      "l": 142.5,
+      "pc": 137,
       "currency": "TWD",
       "name": "STL TECHNOLOGY CO LTD",
       "exchange": "Taipei Exchange",
       "fiftyTwoWeekHigh": 288,
       "fiftyTwoWeekLow": 115,
-      "volume": 1455280,
+      "volume": 628791,
       "averageVolume": 3001270,
-      "marketCap": 9002272768,
-      "peTTM": 18.145695,
+      "marketCap": 9560807424,
+      "peTTM": 19.271523,
       "eps": 7.55,
-      "divYield": 0.017667845,
-      "marketState": "PREPRE",
+      "divYield": 0.018248174,
+      "marketState": "REGULAR",
       "extendedLabel": null
     },
     "LWLG": {
@@ -442,25 +442,25 @@
       "extendedLabel": null
     },
     "6634.TWO": {
-      "c": 53,
-      "d": -0.5,
-      "dp": -0.93457943,
-      "o": 53.5,
-      "h": 53.5,
+      "c": 53.2,
+      "d": 0.20000076,
+      "dp": 0.37735993,
+      "o": 53.2,
+      "h": 53.2,
       "l": 51.5,
-      "pc": 53.5,
+      "pc": 53,
       "currency": "TWD",
       "name": "SINEW",
       "exchange": "Taipei Exchange",
       "fiftyTwoWeekHigh": 85,
       "fiftyTwoWeekLow": 29.05,
-      "volume": 30284,
+      "volume": 11260,
       "averageVolume": 105683,
-      "marketCap": 3778118144,
+      "marketCap": 3792375296,
       "peTTM": null,
       "eps": -1.66,
       "divYield": 0,
-      "marketState": "PREPRE",
+      "marketState": "REGULAR",
       "extendedLabel": null
     }
   },
@@ -487,7 +487,7 @@
       "exchange": "Taipei Exchange",
       "weburl": null,
       "currency": "TWD",
-      "marketCap": 9002272768,
+      "marketCap": 9560807424,
       "ipo": null,
       "ticker": null
     },
@@ -734,7 +734,7 @@
       "exchange": "Taipei Exchange",
       "weburl": null,
       "currency": "TWD",
-      "marketCap": 3778118144,
+      "marketCap": 3792375296,
       "ipo": null,
       "ticker": null
     }
@@ -752,14 +752,14 @@
       "averageVolume": 4740030
     },
     "4931.TWO": {
-      "peTTM": 18.145695,
+      "peTTM": 19.271523,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 288,
       "fiftyTwoWeekLow": 115,
-      "divYield": 1.7667845000000002,
+      "divYield": 1.8248174,
       "beta": null,
       "eps": 7.55,
-      "volume": 1455280,
+      "volume": 628791,
       "averageVolume": 3001270
     },
     "LWLG": {
@@ -968,12 +968,12 @@
       "divYield": 0,
       "beta": null,
       "eps": -1.66,
-      "volume": 30284,
+      "volume": 11260,
       "averageVolume": 105683
     }
   },
   "fxRates": {
     "USD": 1,
-    "TWD": 0.030322326
+    "TWD": 0.030394211
   }
 }
