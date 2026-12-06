@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:12:21.151Z",
+  "updatedAt": "2026-12-06T23:53:32.551Z",
   "quotes": {
     "BRK-B": {
       "c": 581.95,
@@ -42,13 +42,13 @@
       "peTTM": 20.66225,
       "eps": 7.55,
       "divYield": 0.01529052,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "LWLG": {
       "c": 3.22,
-      "d": -0.33,
-      "dp": -9.29577,
+      "d": -0.32999992,
+      "dp": -9.295773,
       "o": 3.38,
       "h": 3.49,
       "l": 3.21,
@@ -58,7 +58,7 @@
       "exchange": "NasdaqCM",
       "fiftyTwoWeekHigh": 18.71,
       "fiftyTwoWeekLow": 2.41,
-      "volume": 2000514,
+      "volume": 2006891,
       "averageVolume": 3654112,
       "marketCap": 497627296,
       "peTTM": null,
@@ -113,18 +113,18 @@
     },
     "APP": {
       "c": 387.49,
-      "d": -13.34,
-      "dp": -3.32809,
+      "d": -13.339996,
+      "dp": -3.3280935,
       "o": 398,
       "h": 408.87,
-      "l": 378.15,
+      "l": 378,
       "pc": 400.83,
       "currency": "USD",
       "name": "Applovin Corporation",
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 738.01,
       "fiftyTwoWeekLow": 225.19,
-      "volume": 4598462,
+      "volume": 4650742,
       "averageVolume": 5110814,
       "marketCap": 128383991808,
       "peTTM": 26.093601,
@@ -135,7 +135,7 @@
     },
     "AMKR": {
       "c": 33.31,
-      "d": -2.93,
+      "d": -2.9300003,
       "dp": -8.08499,
       "o": 34.23,
       "h": 34.445,
@@ -146,7 +146,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 96.68,
       "fiftyTwoWeekLow": 29.2,
-      "volume": 2408755,
+      "volume": 2464423,
       "averageVolume": 4383884,
       "marketCap": 8254557696,
       "peTTM": 13.431452,
@@ -179,8 +179,8 @@
     },
     "POOL": {
       "c": 219.66,
-      "d": 0.37001,
-      "dp": 0.168731,
+      "d": 0.37001038,
+      "dp": 0.16873108,
       "o": 224,
       "h": 225.5999,
       "l": 218.5,
@@ -190,7 +190,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 278.17,
       "fiftyTwoWeekLow": 152.7,
-      "volume": 427383,
+      "volume": 427397,
       "averageVolume": 764757,
       "marketCap": 7846716416,
       "peTTM": 20.152294,
@@ -201,8 +201,8 @@
     },
     "VITL": {
       "c": 9.04,
-      "d": -0.55,
-      "dp": -5.73514,
+      "d": -0.5500002,
+      "dp": -5.7351427,
       "o": 9.59,
       "h": 9.69,
       "l": 8.89,
@@ -212,7 +212,7 @@
       "exchange": "NasdaqGM",
       "fiftyTwoWeekHigh": 36.095,
       "fiftyTwoWeekLow": 7.95,
-      "volume": 1275877,
+      "volume": 1275908,
       "averageVolume": 1871784,
       "marketCap": 388141504,
       "peTTM": null,
@@ -267,8 +267,8 @@
     },
     "LULU": {
       "c": 102.56,
-      "d": -0.580002,
-      "dp": -0.562344,
+      "d": -0.58000183,
+      "dp": -0.5623442,
       "o": 103.49,
       "h": 105.5,
       "l": 101.68,
@@ -278,7 +278,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 225.98,
       "fiftyTwoWeekLow": 90.38,
-      "volume": 2327293,
+      "volume": 2329818,
       "averageVolume": 4045563,
       "marketCap": 11879112704,
       "peTTM": 8.441153,
@@ -355,8 +355,8 @@
     },
     "FTAI": {
       "c": 179.14,
-      "d": -5.36,
-      "dp": -2.90515,
+      "d": -5.3600006,
+      "dp": -2.9051495,
       "o": 182.47,
       "h": 182.47,
       "l": 176.655,
@@ -366,7 +366,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 323.51,
       "fiftyTwoWeekLow": 146.48,
-      "volume": 1341275,
+      "volume": 1341339,
       "averageVolume": 1711685,
       "marketCap": 18319140864,
       "peTTM": 36.336716,
@@ -391,8 +391,8 @@
       "volume": 9445414,
       "averageVolume": 12502730,
       "marketCap": 181624193024,
-      "peTTM": 10.411616,
-      "eps": 3.96,
+      "peTTM": 10.38539,
+      "eps": 3.97,
       "divYield": 0.28138527,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -413,8 +413,8 @@
       "volume": 7414415,
       "averageVolume": 10075982,
       "marketCap": 212555218944,
-      "peTTM": 12.686478,
-      "eps": 6.73,
+      "peTTM": 12.819819,
+      "eps": 6.66,
       "divYield": 0.08299335,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -425,7 +425,7 @@
       "dp": -0.223158,
       "o": 368.6,
       "h": 370.8318,
-      "l": 361.37,
+      "l": 361.4,
       "pc": 362.97,
       "currency": "USD",
       "name": "UnitedHealth Group Incorporated",
@@ -460,7 +460,7 @@
       "peTTM": null,
       "eps": -1.66,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     }
   },
@@ -770,7 +770,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -0.08,
-      "volume": 2000514,
+      "volume": 2006891,
       "averageVolume": 3654112
     },
     "NOK": {
@@ -803,7 +803,7 @@
       "divYield": 0,
       "beta": null,
       "eps": 14.85,
-      "volume": 4598462,
+      "volume": 4650742,
       "averageVolume": 5110814
     },
     "AMKR": {
@@ -814,7 +814,7 @@
       "divYield": 0.9216335000000001,
       "beta": null,
       "eps": 2.48,
-      "volume": 2408755,
+      "volume": 2464423,
       "averageVolume": 4383884
     },
     "MARUY": {
@@ -836,7 +836,7 @@
       "divYield": 2.3256875999999997,
       "beta": null,
       "eps": 10.9,
-      "volume": 427383,
+      "volume": 427397,
       "averageVolume": 764757
     },
     "VITL": {
@@ -847,7 +847,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -0.56,
-      "volume": 1275877,
+      "volume": 1275908,
       "averageVolume": 1871784
     },
     "AER": {
@@ -880,7 +880,7 @@
       "divYield": 0,
       "beta": null,
       "eps": 12.15,
-      "volume": 2327293,
+      "volume": 2329818,
       "averageVolume": 4045563
     },
     "NKE": {
@@ -924,28 +924,28 @@
       "divYield": 1.00271,
       "beta": null,
       "eps": 4.93,
-      "volume": 1341275,
+      "volume": 1341339,
       "averageVolume": 1711685
     },
     "NVO": {
-      "peTTM": 10.411616,
+      "peTTM": 10.38539,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 64.16,
       "fiftyTwoWeekLow": 35.12,
       "divYield": 28.138527000000003,
       "beta": null,
-      "eps": 3.96,
+      "eps": 3.97,
       "volume": 9445414,
       "averageVolume": 12502730
     },
     "BABA": {
-      "peTTM": 12.686478,
+      "peTTM": 12.819819,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 181.1,
       "fiftyTwoWeekLow": 80.96,
       "divYield": 8.299335,
       "beta": null,
-      "eps": 6.73,
+      "eps": 6.66,
       "volume": 7414415,
       "averageVolume": 10075982
     },
@@ -974,6 +974,6 @@
   },
   "fxRates": {
     "USD": 1,
-    "TWD": 0.03026726
+    "TWD": 0.030268177
   }
 }
