@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:53:32.551Z",
+  "updatedAt": "2026-12-07T06:06:08.154Z",
   "quotes": {
     "BRK-B": {
       "c": 581.95,
@@ -20,29 +20,29 @@
       "peTTM": 16.287434,
       "eps": 35.73,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "4931.TWO": {
-      "c": 156,
-      "d": -7.5,
-      "dp": -4.587156,
-      "o": 163.5,
-      "h": 169,
-      "l": 155,
-      "pc": 163.5,
+      "c": 141,
+      "d": -15,
+      "dp": -9.615385,
+      "o": 149,
+      "h": 150.5,
+      "l": 140.5,
+      "pc": 156,
       "currency": "TWD",
       "name": "STL TECHNOLOGY CO LTD",
       "exchange": "Taipei Exchange",
       "fiftyTwoWeekHigh": 288,
       "fiftyTwoWeekLow": 115,
-      "volume": 3538424,
+      "volume": 1621478,
       "averageVolume": 2731817,
-      "marketCap": 10250763264,
-      "peTTM": 20.66225,
+      "marketCap": 9265113088,
+      "peTTM": 18.675497,
       "eps": 7.55,
-      "divYield": 0.01529052,
-      "marketState": "PREPRE",
+      "divYield": 0.016025642,
+      "marketState": "POSTPOST",
       "extendedLabel": null
     },
     "LWLG": {
@@ -64,7 +64,7 @@
       "peTTM": null,
       "eps": -0.08,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "NOK": {
@@ -86,7 +86,7 @@
       "peTTM": 49.5,
       "eps": 0.16,
       "divYield": 0.016990291,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "FLYT": {
@@ -108,7 +108,7 @@
       "peTTM": 385.6324,
       "eps": 0.1095813,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "APP": {
@@ -130,7 +130,7 @@
       "peTTM": 26.093601,
       "eps": 14.85,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "AMKR": {
@@ -152,7 +152,7 @@
       "peTTM": 13.431452,
       "eps": 2.48,
       "divYield": 0.009216335,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "MARUY": {
@@ -174,7 +174,7 @@
       "peTTM": 13.267857,
       "eps": 2.24,
       "divYield": 3.9960039,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "POOL": {
@@ -196,7 +196,7 @@
       "peTTM": 20.152294,
       "eps": 10.9,
       "divYield": 0.023256876,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "VITL": {
@@ -218,7 +218,7 @@
       "peTTM": null,
       "eps": -0.56,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "AER": {
@@ -240,7 +240,7 @@
       "peTTM": 9.04908,
       "eps": 19.56,
       "divYield": 0.009007995,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "AIR": {
@@ -262,7 +262,7 @@
       "peTTM": 22.981558,
       "eps": 4.88,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "LULU": {
@@ -284,7 +284,7 @@
       "peTTM": 8.441153,
       "eps": 12.15,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "NKE": {
@@ -306,7 +306,7 @@
       "peTTM": 16.701925,
       "eps": 2.08,
       "divYield": 0.045467146,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "HSY": {
@@ -328,7 +328,7 @@
       "peTTM": 20.199095,
       "eps": 8.84,
       "divYield": 0.032357592,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "UPS": {
@@ -350,7 +350,7 @@
       "peTTM": 22.947977,
       "eps": 5.19,
       "divYield": 0.055065896,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "FTAI": {
@@ -372,7 +372,7 @@
       "peTTM": 36.336716,
       "eps": 4.93,
       "divYield": 0.0100271,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "NVO": {
@@ -394,7 +394,7 @@
       "peTTM": 10.38539,
       "eps": 3.97,
       "divYield": 0.28138527,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "BABA": {
@@ -416,7 +416,7 @@
       "peTTM": 12.819819,
       "eps": 6.66,
       "divYield": 0.08299335,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "UNH": {
@@ -438,29 +438,29 @@
       "peTTM": 20.671232,
       "eps": 17.52,
       "divYield": 0.024960741,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "6634.TWO": {
-      "c": 58.8,
-      "d": 1.7999992,
-      "dp": 3.1578937,
-      "o": 57,
-      "h": 61.3,
+      "c": 58.5,
+      "d": -0.29999924,
+      "dp": -0.5102028,
+      "o": 59,
+      "h": 59,
       "l": 57,
-      "pc": 57,
+      "pc": 58.8,
       "currency": "TWD",
       "name": "SINEW",
       "exchange": "Taipei Exchange",
       "fiftyTwoWeekHigh": 85,
       "fiftyTwoWeekLow": 29.05,
-      "volume": 165156,
+      "volume": 69994,
       "averageVolume": 104634,
-      "marketCap": 4191572480,
+      "marketCap": 4170187008,
       "peTTM": null,
       "eps": -1.66,
       "divYield": 0,
-      "marketState": "PREPRE",
+      "marketState": "POSTPOST",
       "extendedLabel": null
     }
   },
@@ -487,7 +487,7 @@
       "exchange": "Taipei Exchange",
       "weburl": null,
       "currency": "TWD",
-      "marketCap": 10250763264,
+      "marketCap": 9265113088,
       "ipo": null,
       "ticker": null
     },
@@ -734,7 +734,7 @@
       "exchange": "Taipei Exchange",
       "weburl": null,
       "currency": "TWD",
-      "marketCap": 4191572480,
+      "marketCap": 4170187008,
       "ipo": null,
       "ticker": null
     }
@@ -752,14 +752,14 @@
       "averageVolume": 4785477
     },
     "4931.TWO": {
-      "peTTM": 20.66225,
+      "peTTM": 18.675497,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 288,
       "fiftyTwoWeekLow": 115,
-      "divYield": 1.529052,
+      "divYield": 1.6025642,
       "beta": null,
       "eps": 7.55,
-      "volume": 3538424,
+      "volume": 1621478,
       "averageVolume": 2731817
     },
     "LWLG": {
@@ -968,12 +968,12 @@
       "divYield": 0,
       "beta": null,
       "eps": -1.66,
-      "volume": 165156,
+      "volume": 69994,
       "averageVolume": 104634
     }
   },
   "fxRates": {
     "USD": 1,
-    "TWD": 0.030268177
+    "TWD": 0.030289263
   }
 }
