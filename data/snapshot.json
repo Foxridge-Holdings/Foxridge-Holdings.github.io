@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:18:04.772Z",
+  "updatedAt": "2026-12-14T00:29:24.313Z",
   "quotes": {
     "BRK-B": {
       "c": 560.72,
@@ -36,13 +36,13 @@
       "exchange": "Taipei Exchange",
       "fiftyTwoWeekHigh": 288,
       "fiftyTwoWeekLow": 115,
-      "volume": 1320736,
+      "volume": 1325950,
       "averageVolume": 2557611,
       "marketCap": 8936562688,
       "peTTM": 18.013245,
       "eps": 7.55,
       "divYield": 0.016722407,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "LWLG": {
@@ -58,7 +58,7 @@
       "exchange": "NasdaqCM",
       "fiftyTwoWeekHigh": 18.71,
       "fiftyTwoWeekLow": 2.41,
-      "volume": 3050116,
+      "volume": 3051480,
       "averageVolume": 3658265,
       "marketCap": 458991648,
       "peTTM": null,
@@ -124,7 +124,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 738.01,
       "fiftyTwoWeekLow": 225.19,
-      "volume": 4742431,
+      "volume": 4815351,
       "averageVolume": 5298664,
       "marketCap": 148607893504,
       "peTTM": 30.204039,
@@ -146,7 +146,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 96.68,
       "fiftyTwoWeekLow": 29.2,
-      "volume": 2871448,
+      "volume": 2971422,
       "averageVolume": 4299379,
       "marketCap": 7570600960,
       "peTTM": 12.318548,
@@ -190,7 +190,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 278.17,
       "fiftyTwoWeekLow": 152.7,
-      "volume": 467046,
+      "volume": 467054,
       "averageVolume": 760601,
       "marketCap": 7575943168,
       "peTTM": 19.456882,
@@ -212,7 +212,7 @@
       "exchange": "NasdaqGM",
       "fiftyTwoWeekHigh": 36.095,
       "fiftyTwoWeekLow": 7.95,
-      "volume": 1190625,
+      "volume": 1194591,
       "averageVolume": 1879528,
       "marketCap": 386853440,
       "peTTM": null,
@@ -278,7 +278,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 225.98,
       "fiftyTwoWeekLow": 90.38,
-      "volume": 4803218,
+      "volume": 4813047,
       "averageVolume": 4013457,
       "marketCap": 10325554176,
       "peTTM": 8.45977,
@@ -366,7 +366,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 323.51,
       "fiftyTwoWeekLow": 146.48,
-      "volume": 1103606,
+      "volume": 1103944,
       "averageVolume": 1735521,
       "marketCap": 18348795904,
       "peTTM": 35.885998,
@@ -460,7 +460,7 @@
       "peTTM": null,
       "eps": -1.66,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     }
   },
@@ -759,7 +759,7 @@
       "divYield": 1.6722407000000001,
       "beta": null,
       "eps": 7.55,
-      "volume": 1320736,
+      "volume": 1325950,
       "averageVolume": 2557611
     },
     "LWLG": {
@@ -770,7 +770,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -0.08,
-      "volume": 3050116,
+      "volume": 3051480,
       "averageVolume": 3658265
     },
     "NOK": {
@@ -803,7 +803,7 @@
       "divYield": 0,
       "beta": null,
       "eps": 14.85,
-      "volume": 4742431,
+      "volume": 4815351,
       "averageVolume": 5298664
     },
     "AMKR": {
@@ -814,7 +814,7 @@
       "divYield": 1.1140759999999998,
       "beta": null,
       "eps": 2.48,
-      "volume": 2871448,
+      "volume": 2971422,
       "averageVolume": 4299379
     },
     "MARUY": {
@@ -836,7 +836,7 @@
       "divYield": 2.372093,
       "beta": null,
       "eps": 10.9,
-      "volume": 467046,
+      "volume": 467054,
       "averageVolume": 760601
     },
     "VITL": {
@@ -847,7 +847,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -0.56,
-      "volume": 1190625,
+      "volume": 1194591,
       "averageVolume": 1879528
     },
     "AER": {
@@ -880,7 +880,7 @@
       "divYield": 0,
       "beta": null,
       "eps": 11.31,
-      "volume": 4803218,
+      "volume": 4813047,
       "averageVolume": 4013457
     },
     "NKE": {
@@ -924,7 +924,7 @@
       "divYield": 1.0419014,
       "beta": null,
       "eps": 5,
-      "volume": 1103606,
+      "volume": 1103944,
       "averageVolume": 1735521
     },
     "NVO": {
@@ -974,6 +974,6 @@
   },
   "fxRates": {
     "USD": 1,
-    "TWD": 0.030263597
+    "TWD": 0.030273672
   }
 }
