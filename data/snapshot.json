@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:47:36.549Z",
+  "updatedAt": "2026-12-20T21:03:37.314Z",
   "quotes": {
     "BRK-B": {
       "c": 576.17,
@@ -58,7 +58,7 @@
       "exchange": "NasdaqCM",
       "fiftyTwoWeekHigh": 18.71,
       "fiftyTwoWeekLow": 2.41,
-      "volume": 4175678,
+      "volume": 4187912,
       "averageVolume": 3660154,
       "marketCap": 505354432,
       "peTTM": null,
@@ -124,7 +124,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 738.01,
       "fiftyTwoWeekLow": 225.19,
-      "volume": 13204846,
+      "volume": 13341128,
       "averageVolume": 5369073,
       "marketCap": 162914369536,
       "peTTM": 30.315044,
@@ -146,7 +146,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 96.68,
       "fiftyTwoWeekLow": 28.94,
-      "volume": 5094925,
+      "volume": 5109125,
       "averageVolume": 4211904,
       "marketCap": 8214908416,
       "peTTM": 13.530613,
@@ -190,7 +190,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 278.17,
       "fiftyTwoWeekLow": 152.7,
-      "volume": 1066720,
+      "volume": 1066734,
       "averageVolume": 720482,
       "marketCap": 7148349440,
       "peTTM": 18.274887,
@@ -212,7 +212,7 @@
       "exchange": "NasdaqGM",
       "fiftyTwoWeekHigh": 33.57,
       "fiftyTwoWeekLow": 7.95,
-      "volume": 1647460,
+      "volume": 1647492,
       "averageVolume": 1819031,
       "marketCap": 414332448,
       "peTTM": null,
@@ -278,7 +278,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 217.22,
       "fiftyTwoWeekLow": 87.81,
-      "volume": 5151501,
+      "volume": 5164716,
       "averageVolume": 3859992,
       "marketCap": 9783808000,
       "peTTM": 8.167567,
@@ -366,7 +366,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 323.51,
       "fiftyTwoWeekLow": 146.48,
-      "volume": 1566562,
+      "volume": 1567363,
       "averageVolume": 1699635,
       "marketCap": 19515600896,
       "peTTM": 37.20078,
@@ -770,7 +770,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -0.08,
-      "volume": 4175678,
+      "volume": 4187912,
       "averageVolume": 3660154
     },
     "NOK": {
@@ -803,7 +803,7 @@
       "divYield": 0,
       "beta": null,
       "eps": 16.22,
-      "volume": 13204846,
+      "volume": 13341128,
       "averageVolume": 5369073
     },
     "AMKR": {
@@ -814,7 +814,7 @@
       "divYield": 0.9952323500000001,
       "beta": null,
       "eps": 2.45,
-      "volume": 5094925,
+      "volume": 5109125,
       "averageVolume": 4211904
     },
     "MARUY": {
@@ -836,7 +836,7 @@
       "divYield": 2.5595985000000003,
       "beta": null,
       "eps": 10.95,
-      "volume": 1066720,
+      "volume": 1066734,
       "averageVolume": 720482
     },
     "VITL": {
@@ -847,7 +847,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -0.56,
-      "volume": 1647460,
+      "volume": 1647492,
       "averageVolume": 1819031
     },
     "AER": {
@@ -880,7 +880,7 @@
       "divYield": 0,
       "beta": null,
       "eps": 11.1,
-      "volume": 5151501,
+      "volume": 5164716,
       "averageVolume": 3859992
     },
     "NKE": {
@@ -924,7 +924,7 @@
       "divYield": 1.0081194999999998,
       "beta": null,
       "eps": 5.13,
-      "volume": 1566562,
+      "volume": 1567363,
       "averageVolume": 1699635
     },
     "NVO": {
@@ -974,6 +974,6 @@
   },
   "fxRates": {
     "USD": 1,
-    "TWD": 0.030237973
+    "TWD": 0.030208742
   }
 }
