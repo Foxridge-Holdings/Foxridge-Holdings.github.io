@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:53:04.872Z",
+  "updatedAt": "2026-12-26T09:24:19.258Z",
   "quotes": {
     "BRK-B": {
       "c": 587.84,
@@ -347,8 +347,8 @@
       "volume": 1414864,
       "averageVolume": 5128226,
       "marketCap": 98029666304,
-      "peTTM": 22.013384,
-      "eps": 5.23,
+      "peTTM": 22.183044,
+      "eps": 5.19,
       "divYield": 0.057553954,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -906,13 +906,13 @@
       "averageVolume": 1913934
     },
     "UPS": {
-      "peTTM": 22.013384,
+      "peTTM": 22.183044,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 122.41,
       "fiftyTwoWeekLow": 91.56,
       "divYield": 5.755395399999999,
       "beta": null,
-      "eps": 5.23,
+      "eps": 5.19,
       "volume": 1414864,
       "averageVolume": 5128226
     },
