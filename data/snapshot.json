@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:17:25.502Z",
+  "updatedAt": "2026-12-26T21:21:55.814Z",
   "quotes": {
     "BRK-B": {
       "c": 587.84,
@@ -36,7 +36,7 @@
       "exchange": "Taipei Exchange",
       "fiftyTwoWeekHigh": 288,
       "fiftyTwoWeekLow": 113.5,
-      "volume": 951506,
+      "volume": 960593,
       "averageVolume": 2376441,
       "marketCap": 8378027520,
       "peTTM": 16.887417,
@@ -759,7 +759,7 @@
       "divYield": 1.968504,
       "beta": null,
       "eps": 7.55,
-      "volume": 951506,
+      "volume": 960593,
       "averageVolume": 2376441
     },
     "LWLG": {
