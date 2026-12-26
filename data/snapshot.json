@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:24:19.258Z",
+  "updatedAt": "2026-12-26T17:17:25.502Z",
   "quotes": {
     "BRK-B": {
       "c": 587.84,
@@ -122,7 +122,7 @@
       "currency": "USD",
       "name": "Applovin Corporation",
       "exchange": "NasdaqGS",
-      "fiftyTwoWeekHigh": 732,
+      "fiftyTwoWeekHigh": 705.39,
       "fiftyTwoWeekLow": 225.19,
       "volume": 2168188,
       "averageVolume": 5336450,
@@ -798,7 +798,7 @@
     "APP": {
       "peTTM": 34.050503,
       "pbAnnual": null,
-      "fiftyTwoWeekHigh": 732,
+      "fiftyTwoWeekHigh": 705.39,
       "fiftyTwoWeekLow": 225.19,
       "divYield": 0,
       "beta": null,
