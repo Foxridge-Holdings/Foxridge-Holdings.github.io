@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:17:38.660Z",
+  "updatedAt": "2026-12-26T00:53:04.872Z",
   "quotes": {
     "BRK-B": {
       "c": 587.84,
@@ -83,8 +83,8 @@
       "volume": 15247657,
       "averageVolume": 65179660,
       "marketCap": 46855987200,
-      "peTTM": 51.75,
-      "eps": 0.16,
+      "peTTM": 48.70588,
+      "eps": 0.17,
       "divYield": 0.016887818,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -292,7 +292,7 @@
       "d": 0.280003,
       "dp": 0.848236,
       "o": 32.98,
-      "h": 33.41,
+      "h": 33.415,
       "l": 32.894,
       "pc": 33.01,
       "currency": "USD",
@@ -303,8 +303,8 @@
       "volume": 8595823,
       "averageVolume": 30671009,
       "marketCap": 49445933056,
-      "peTTM": 17.42932,
-      "eps": 1.91,
+      "peTTM": 18.702248,
+      "eps": 1.78,
       "divYield": 0.049681917,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -391,8 +391,8 @@
       "volume": 3862046,
       "averageVolume": 11589658,
       "marketCap": 174400733184,
-      "peTTM": 10.002525,
-      "eps": 3.96,
+      "peTTM": 10.027848,
+      "eps": 3.95,
       "divYield": 0.29786152,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -774,13 +774,13 @@
       "averageVolume": 3587719
     },
     "NOK": {
-      "peTTM": 51.75,
+      "peTTM": 48.70588,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 17.45,
       "fiftyTwoWeekLow": 6.06,
       "divYield": 1.6887817999999999,
       "beta": null,
-      "eps": 0.16,
+      "eps": 0.17,
       "volume": 15247657,
       "averageVolume": 65179660
     },
@@ -884,13 +884,13 @@
       "averageVolume": 3757511
     },
     "NKE": {
-      "peTTM": 17.42932,
+      "peTTM": 18.702248,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 68.49,
       "fiftyTwoWeekLow": 31.33,
       "divYield": 4.9681917,
       "beta": null,
-      "eps": 1.91,
+      "eps": 1.78,
       "volume": 8595823,
       "averageVolume": 30671009
     },
@@ -928,13 +928,13 @@
       "averageVolume": 1697834
     },
     "NVO": {
-      "peTTM": 10.002525,
+      "peTTM": 10.027848,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 64.16,
       "fiftyTwoWeekLow": 35.12,
       "divYield": 29.786151999999998,
       "beta": null,
-      "eps": 3.96,
+      "eps": 3.95,
       "volume": 3862046,
       "averageVolume": 11589658
     },
